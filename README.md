@@ -21,3 +21,15 @@ A Python tool that evaluates the strength of user‑entered passwords by checkin
 ---
 
 ## 📂 Project Structure
+Enter a password to analyze: MySecurePass!23
+
+--- Password Analysis ---
+Password: MySecurePass!23
+Score: 6
+Verdict: 🔒 Strong password
+Estimated crack time: 2.50 years
+Feedback:
+- ✅ Good length (12+ characters).
+
+Author
+Developed by Lucy Njeri Mucheru Cybersecurity Analyst | Python Enthusiast | Mentor
